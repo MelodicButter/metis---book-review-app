@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Metis</string>
+    <string name="title_activity_main_screen">MainScreen</string>
+    <string name="title_text">Book Forum</string>
+    <string name="login_label">Login</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+</resources>
